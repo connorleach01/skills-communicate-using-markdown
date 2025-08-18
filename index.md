@@ -12,6 +12,7 @@ Changed this for fun
 
 
 ''' python
-Print('Hello World')
+var = 'Hello World';
 '''
+
 
